@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Justin Bieber - Músicas</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Cabeçalho -->
+  <header>
+    <h1 tabindex="0">Justin Bieber</h1>
+    <nav>
+      <ul>
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#musicas">Músicas</a></li>
+        <li><a href="#fotos">Fotos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Sessão Sobre -->
+  <section id="sobre">
+    <h2 tabindex="0">Sobre Justin Bieber</h2>
+    <p>
+      Justin Drew Bieber é um cantor canadense, nascido em 1994. Ficou famoso ainda adolescente com músicas como 
+      <strong>“Baby”</strong> e <strong>“One Time”</strong>. Ao longo da carreira, lançou álbuns de sucesso como 
+      <em>Believe</em>, <em>Purpose</em>, <em>Changes</em> e <em>Justice</em>, tornando-se um dos artistas mais influentes do pop mundial.
+    </p>
+  </section>
+
+  <!-- Sessão Músicas -->
+  <section id="musicas">
+    <h2 tabindex="0">Músicas</h2>
+    <ul>
+      <li><a href="https://www.youtube.com/watch?v=kffacxfA7G4" target="_blank">Baby</a></li>
+      <li><a href="https://www.youtube.com/watch?v=fRh_vgS2dFE" target="_blank">Sorry</a></li>
+      <li><a href="https://www.youtube.com/watch?v=oyEuk8j8imI" target="_blank">Love Yourself</a></li>
+      <li><a href="https://www.youtube.com/watch?v=DK_0jXPuIr0" target="_blank">What Do You Mean?</a></li>
+      <li><a href="https://www.youtube.com/watch?v=tQ0yjYUFKAE" target="_blank">Peaches</a></li>
+    </ul>
+  </section>
+
+  <!-- Sessão Fotos -->
+  <section id="fotos">
+    <h2 tabindex="0">Fotos</h2>
+    <div class="fotos">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/5/5e/Justin_Bieber_in_2009.jpg" 
+           alt="Justin Bieber jovem em 2009" tabindex="0">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/Justin_Bieber_in_2016.jpg" 
+           alt="Justin Bieber em 2016" tabindex="0">
+    </div>
+  </section>
+
+  <!-- Rodapé -->
+  <footer>
+    <p>Site de fãs - Justin Bieber © 2025</p>
+    <button onclick="aumentarFonte()">A+</button>
+    <button onclick="diminuirFonte()">A-</button>
+    <button onclick="alternarContraste()">Alto Contraste</button>
+  </footer>
+
+  <script>
+    // Funções de acessibilidade
+    function aumentarFonte() {
+      document.body.style.fontSize = "larger";
+    }
+    function diminuirFonte() {
+      document.body.style.fontSize = "smaller";
+    }
+    function alternarContraste() {
+      document.body.classList.toggle("alto-contraste");
+    }
+  </script>
+</body>
+</html>
